@@ -2,6 +2,8 @@
 
 See every AI subscription quota you own, in one glance, without leaving OpenCode.
 
+![Usage Panel screenshot](docs/screenshot.png)
+
 Usage Panel is a GUI plugin for [OpenCode](https://opencode.ai) that pins a
 quota dashboard to the left-sidebar footer. If you juggle Claude, ChatGPT,
 Antigravity, OpenCode Go and Muse subscriptions, you know the ritual:
