@@ -1,0 +1,7 @@
+id = "usage-panel"
+name = "Usage"
+version = "0.1.6"
+contract = "1.20"
+entry = "init.js"
+description = "Left-sidebar footer Usage slot: Claude, GPT, AGY, OC-Go and Muse quota"
+capabilities = ["process"]

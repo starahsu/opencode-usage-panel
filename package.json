@@ -1,0 +1,12 @@
+{
+  "description": "Psychoscript GUI plugin: left-sidebar footer Usage slot with Claude/GPT/AGY/OC-Go/Muse quota.",
+  "exports": {
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "gui"
+  ],
+  "name": "usage-panel",
+  "private": true,
+  "version": "0.1.6"
+}
